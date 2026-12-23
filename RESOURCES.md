@@ -81,6 +81,7 @@ Timeless (global) classics:
 - **CRA My Account** — Your exact TFSA/RRSP/FHSA room and tax info.
 - **Compound interest calculators** — e.g. on getsmarteraboutmoney.ca / FCAC.
 - **adjustedcostbase.ca** — Track ACB for taxable accounts.
+- **[myCostBase](https://mycostbase.ca/)** — Canadian adjusted cost base tracking for taxable investment accounts, including pooled cost tracking and T5008 reconciliation.
 - **Portfolio Visualizer / backtesting tools** — Model allocations (use cautiously;
   past ≠ future).
 - **Fund provider pages** — Vanguard Canada, iShares (BlackRock) Canada, BMO ETFs,
